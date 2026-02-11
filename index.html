@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZONE | Elite Performance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0a; color: white; scroll-behavior: smooth; }
+        
+        /* Custom Glowing CTA */
+        .glow-cta {
+            box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+            transition: all 0.3s ease;
+        }
+        .glow-cta:hover {
+            box-shadow: 0 0 25px rgba(34, 197, 94, 0.7);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Image & Overlay */
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Dark Map Filter */
+        .dark-map {
+            filter: grayscale(1) invert(1) contrast(1.2) opacity(0.8);
+        }
+    </style>
+</head>
+<body id="home">
+
+    <header class="relative h-screen hero-gradient">
+        <nav class="fixed top-0 w-full z-50 px-6 py-5 backdrop-blur-md bg-black/20 border-b border-white/5">
+            <div class="max-w-7xl mx-auto relative flex items-center justify-between">
+                
+                <div class="text-2xl font-black tracking-tighter text-white z-20">
+                    Fit<span class="text-green-500">ZONE</span>
+                </div>
+                
+                <div class="hidden md:flex absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 space-x-8 text-xs font-bold uppercase tracking-widest z-10">
+                    <a href="#home" class="text-green-500 transition">Home</a>
+                    <a href="#services" class="hover:text-green-500 transition">Services</a>
+                    <a href="#trainers" class="hover:text-green-500 transition">Trainers</a>
+                    <a href="#testimonials" class="hover:text-green-500 transition">Trust</a>
+                </div>
+
+                <div class="flex items-center z-20">
+                    <button class="glow-cta bg-green-500 text-black font-black py-2 px-5 rounded-full md:px-8 md:py-3 text-[10px] md:text-xs tracking-widest uppercase">
+                        Join The Elite
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+
+        <div class="flex flex-col items-center justify-center h-full text-center px-4">
+            <h1 class="text-5xl md:text-8xl font-black italic uppercase leading-none mb-6">Forge Your <br><span class="text-green-500">Greatness.</span></h1>
+            <p class="max-w-xl text-gray-400 text-lg mb-8 font-light">State-of-the-art equipment, world-class coaching, and a community of high-performers.</p>
+            <div class="flex space-x-4">
+                <a href="#contact" class="bg-white text-black font-bold px-8 py-3 hover:bg-green-500 transition uppercase text-sm tracking-widest">Explore Facility</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="py-24 px-6 bg-[#0f0f0f]">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-black mb-12 border-l-4 border-green-500 pl-4 uppercase italic">Premium Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 bg-zinc-900 border border-white/5 hover:border-green-500/50 transition duration-500 group">
+                    <h3 class="text-xl font-bold mb-4 uppercase group-hover:text-green-500 transition">Elite Training</h3>
+                    <p class="text-gray-400">Customized biological programming tailored to your specific metabolic needs.</p>
+                </div>
+                <div class="p-8 bg-zinc-900 border border-white/5 hover:border-green-500/50 transition duration-500 group">
+                    <h3 class="text-xl font-bold mb-4 uppercase group-hover:text-green-500 transition">Bio-Recovery</h3>
+                    <p class="text-gray-400">Cryotherapy, Infrared Saunas, and Hyperbaric chambers for peak recovery.</p>
+                </div>
+                <div class="p-8 bg-zinc-900 border border-white/5 hover:border-green-500/50 transition duration-500 group">
+                    <h3 class="text-xl font-bold mb-4 uppercase group-hover:text-green-500 transition">Nutrition Coaching</h3>
+                    <p class="text-gray-400">Macro-nutrient management and meal prep delivery integration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trainers" class="py-24 px-6 bg-black">
+        <div class="max-w-6xl mx-auto text-center mb-16">
+            <h2 class="text-4xl font-black uppercase italic">Master Coaches</h2>
+            <p class="text-gray-500 mt-2 uppercase tracking-widest text-xs">Led by world-class athletes</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="h-96 bg-zinc-800 relative group overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fe?auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" alt="Alex Thorne">
+                <div class="absolute bottom-0 left-0 p-6 z-10">
+                    <p class="text-green-500 font-bold uppercase text-[10px] tracking-widest">Strength & Power</p>
+                    <h4 class="text-xl font-black uppercase">Alex Thorne</h4>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+            </div>
+            <div class="h-96 bg-zinc-800 relative group overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1548690312-e3b507d17a4d?auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" alt="Sarah Vane">
+                <div class="absolute bottom-0 left-0 p-6 z-10">
+                    <p class="text-green-500 font-bold uppercase text-[10px] tracking-widest">Conditioning</p>
+                    <h4 class="text-xl font-black uppercase">Sarah Vane</h4>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+            </div>
+            <div class="h-96 bg-zinc-800 relative group overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" alt="Marcus Reid">
+                <div class="absolute bottom-0 left-0 p-6 z-10">
+                    <p class="text-green-500 font-bold uppercase text-[10px] tracking-widest">Olympic Lifting</p>
+                    <h4 class="text-xl font-black uppercase">Marcus Reid</h4>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+            </div>
+            <div class="h-96 bg-zinc-800 relative group overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1534367610445-3f560fa3c22d?auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" alt="Elena Frost">
+                <div class="absolute bottom-0 left-0 p-6 z-10">
+                    <p class="text-green-500 font-bold uppercase text-[10px] tracking-widest">Mobility Expert</p>
+                    <h4 class="text-xl font-black uppercase">Elena Frost</h4>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-24 px-6 bg-zinc-950">
+        <div class="max-w-4xl mx-auto text-center italic">
+            <p class="text-2xl md:text-3xl text-gray-300">"FitZONE isn't just a gym; it's the high-performance culture I needed. I lost 20lbs of fat and gained a mindset of steel."</p>
+            <div class="mt-8 font-bold text-green-500">— James Miller, CEO</div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 bg-black">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-4xl font-black uppercase italic mb-6">Start Your <span class="text-green-500">Legacy</span></h2>
+                <p class="text-gray-400 mb-8 leading-relaxed">Ready to take the first step? Complete the form for a private tour and a complimentary performance assessment.</p>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4 text-gray-300 font-bold text-sm uppercase tracking-widest">
+                        <span class="text-green-500">01 /</span> Personal Assessment
+                    </div>
+                    <div class="flex items-center space-x-4 text-gray-300 font-bold text-sm uppercase tracking-widest">
+                        <span class="text-green-500">02 /</span> State-of-the-Art Gear
+                    </div>
+                </div>
+            </div>
+            <form class="space-y-4 bg-zinc-900 p-8 rounded-sm border border-white/5">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Full Name" class="bg-black border border-white/10 p-4 focus:border-green-500 outline-none transition text-white">
+                    <input type="email" placeholder="Email Address" class="bg-black border border-white/10 p-4 focus:border-green-500 outline-none transition text-white">
+                </div>
+                <textarea placeholder="Tell us about your fitness goals" rows="4" class="w-full bg-black border border-white/10 p-4 focus:border-green-500 outline-none transition text-white"></textarea>
+                <button class="w-full bg-green-500 text-black font-black py-4 uppercase tracking-widest hover:bg-white transition duration-300">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black border-t border-white/10 pt-20 pb-10 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+                <div class="space-y-6">
+                    <div class="text-2xl font-black tracking-tighter text-white">Fit<span class="text-green-500">ZONE</span></div>
+                    <p class="text-gray-400 text-sm">Building the world's most disciplined community. We provide the tools; you provide the will.</p>
+                    <div class="flex space-x-4 font-bold text-xs uppercase tracking-tighter">
+                        <a href="#" class="text-gray-500 hover:text-green-500 transition">Instagram</a>
+                        <a href="#" class="text-gray-500 hover:text-green-500 transition">Youtube</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold uppercase text-xs tracking-widest text-green-500 mb-6">Navigation</h4>
+                    <ul class="space-y-3 text-sm text-gray-400 uppercase font-bold text-[10px]">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Programs</a></li>
+                        <li><a href="#trainers" class="hover:text-white transition">Staff</a></li>
+                        <li><a href="#" class="hover:text-white transition">Privacy</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold uppercase text-xs tracking-widest text-green-500 mb-6">Visit</h4>
+                    <p class="text-sm text-gray-400">123 Industrial Way<br>Performance District<br>New York, NY 10001</p>
+                    <p class="mt-4 text-sm font-bold">+1 (555) 012-3456</p>
+                </div>
+
+                <div class="w-full h-44 bg-zinc-900 rounded-sm overflow-hidden border border-white/10">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1650000000000!5m2!1sen!2sus" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="dark-map">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/5 text-[10px] text-gray-600 uppercase tracking-widest">
+                <p>© 2026 FitZONE Performance. Designed for Excellence.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
